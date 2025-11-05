@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/Users/linfanao/anaconda3/bin/python3",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.env.osx": {
+    "PATH": "/Users/linfanao/anaconda3/bin:${env:PATH}"
+  }
+}
